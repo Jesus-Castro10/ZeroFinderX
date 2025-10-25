@@ -1,0 +1,52 @@
+/* Estilo del toolbar principal */
+.custom-toolbar {
+  --background: #3b82f6; /* azul primario */
+  --color: #ffffff; /* texto blanco */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 0 1rem;
+}
+
+/* Contenedor interno para alinear elementos */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px; 
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.nav-item {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #e0f2fe;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+
+@media (max-width: 600px) {
+  .header-container {
+    flex-direction: column;
+    height: auto;
+    gap: 0.5rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+}

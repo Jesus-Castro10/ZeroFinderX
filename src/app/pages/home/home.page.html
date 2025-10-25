@@ -1,0 +1,52 @@
+<ion-content [fullscreen]="true">
+  <app-header></app-header>
+
+  <section class="home-section">
+    <h2 class="home-title">Calculadora de Métodos Numéricos</h2>
+    <p class="home-subtitle">Selecciona un método para comenzar</p>
+
+    <div class="card-grid">
+      <app-card
+        title="Método de Bisección"
+        description="Encuentra raíces dividiendo intervalos en mitades."
+        icon="git-branch-outline"
+        (select)="goToMethod('biseccion')"
+      ></app-card>
+
+      <app-card
+        title="Método de Falsa Posición"
+        description="Usa interpolación lineal para hallar raíces."
+        icon="analytics-outline"
+        (select)="goToMethod('falsa-posicion')"
+      ></app-card>
+
+      <app-card
+        title="Método de Punto Fijo"
+        description="Itera funciones hasta estabilizar el valor."
+        icon="refresh-outline"
+        (select)="goToMethod('punto-fijo')"
+      ></app-card>
+
+      <app-card
+        title="Gauss-Jordan"
+        description="Resuelve sistemas lineales mediante eliminación total."
+        icon="calculator-outline"
+        (select)="goToMethod('gauss-jordan')"
+      ></app-card>
+
+      <app-card
+        title="Jacobi"
+        description="Resuelve sistemas lineales iterando cada variable."
+        icon="git-compare-outline"
+        (select)="goToMethod('jacobi')"
+      ></app-card>
+
+      <app-card
+        title="Gauss-Seidel"
+        description="Itera soluciones ajustando variables sucesivamente."
+        icon="pulse-outline"
+        (select)="goToMethod('gauss-seidel')"
+      ></app-card>
+    </div>
+  </section>
+</ion-content>
